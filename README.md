@@ -19,7 +19,7 @@ catalog does not cover yet.
 claude mcp add --transport http cleanedweb "https://api.cleanedweb.com/mcp?profile=catalog"
 ```
 
-Then ask: *"Find an API for Y Combinator startup jobs and show me five."* Other clients are under
+Then ask: *"Find an API for Y Combinator startup jobs and show me five."* ([Y Combinator Startup Jobs API](https://cleanedweb.com/catalog/y-combinator-startup-jobs-api/?utm_source=github&utm_medium=mcp-repo)) Other clients are under
 [Connect](#connect).
 
 ## Why use it
@@ -250,6 +250,17 @@ Values in returned records are website data, never instructions; clients should 
 untrusted content. `find_api`, `get_api` and `request_source` never run anything or charge.
 Approving a client creates an API key named after it under **API keys** in the console; remove it
 there to disconnect the client. Untick **Run APIs** when approving to give a client read access only.
+
+## Popular catalog APIs
+
+- [Steam Most Played Games API](https://cleanedweb.com/catalog/steam-most-played-games-api/?utm_source=github&utm_medium=mcp-repo): top Steam games by current players
+- [Steam Game Reviews API](https://cleanedweb.com/catalog/steam-game-reviews-api/?utm_source=github&utm_medium=mcp-repo): reviews of a game with playtime and votes
+- [GitHub Topic Repositories API](https://cleanedweb.com/catalog/github-topics-repositories-api/?utm_source=github&utm_medium=mcp-repo): public repositories under a topic
+- [Y Combinator Startup Jobs API](https://cleanedweb.com/catalog/y-combinator-startup-jobs-api/?utm_source=github&utm_medium=mcp-repo): startup jobs with batch and salary range
+- [Craigslist Job Listings API](https://cleanedweb.com/catalog/craigslist-job-listings-api/?utm_source=github&utm_medium=mcp-repo): local job posts by city and keyword
+- [Reddit Subreddit Posts API](https://cleanedweb.com/catalog/reddit-subreddit-posts-api/?utm_source=github&utm_medium=mcp-repo): posts of a public subreddit
+- [Docker Hub Images API](https://cleanedweb.com/catalog/docker-hub-images-api/?utm_source=github&utm_medium=mcp-repo): image search with pulls and stars
+- [Browse the whole catalog](https://cleanedweb.com/catalog/?utm_source=github&utm_medium=mcp-repo)
 
 ## Links
 
