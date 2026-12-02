@@ -132,12 +132,22 @@ gemini extensions install https://github.com/cleanedweb/cleanedweb-mcp
 
 Then sign in from Gemini CLI with `/mcp auth cleanedweb`; until then `/mcp` lists the server as disconnected.
 
-**Windsurf** (`~/.codeium/windsurf/mcp_config.json`)
+**Windsurf / Devin Desktop** (`~/.codeium/windsurf/mcp_config.json`)
 
 ```json
 {
   "mcpServers": {
     "cleanedweb": { "serverUrl": "https://api.cleanedweb.com/mcp?profile=catalog" }
+  }
+}
+```
+
+**Zed** (Settings → AI → MCP Servers → Add Remote Server, or `settings.json`; Zed asks you to sign in)
+
+```json
+{
+  "context_servers": {
+    "cleanedweb": { "url": "https://api.cleanedweb.com/mcp?profile=catalog" }
   }
 }
 ```
