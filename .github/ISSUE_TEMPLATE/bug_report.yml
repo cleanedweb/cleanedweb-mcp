@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not connect or work as documented
+labels: [bug]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: What are you using?
+      options:
+        - Hosted server, connected directly (URL in the client)
+        - npm proxy (npx @cleanedweb/mcp)
+        - Python proxy (uvx cleanedweb-mcp)
+        - Claude Desktop extension (.mcpb)
+        - Claude Code / Cursor / Codex plugin
+        - Gemini CLI extension
+        - Docker
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+      placeholder: e.g. Claude Code 2.3.1, Cursor 1.9, VS Code 1.106
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got. Include error messages. Never paste an API key.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, and the Node.js or Python version if you use a local proxy.

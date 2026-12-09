@@ -282,4 +282,6 @@ Support: [cleanedweb.com/contact](https://cleanedweb.com/contact/?utm_source=git
 
 Postman: [public workspace](https://www.postman.com/cleanedweb/cleanedweb-api/overview) with an MCP collection and a REST collection (find, run and example calls with saved responses; also in [postman/](postman/cleanedweb.postman_collection.json)).
 
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
+
 The files in this repository are MIT-licensed. The CleanedWeb service is governed by its own terms.

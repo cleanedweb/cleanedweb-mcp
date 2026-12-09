@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Request a website or API
+    url: https://cleanedweb.com/catalog/?utm_source=github&utm_medium=mcp-repo
+    about: Ask for a site the catalog lacks with the request_source tool, or from the catalog page.
+  - name: Documentation
+    url: https://cleanedweb.com/docs/mcp/?utm_source=github&utm_medium=mcp-repo
+    about: Setup for every supported client.
+  - name: Security vulnerability
+    url: https://github.com/cleanedweb/cleanedweb-mcp/security/advisories/new
+    about: Report privately, not as a public issue.
