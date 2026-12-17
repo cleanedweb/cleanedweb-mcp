@@ -23,13 +23,15 @@
   "tools": [
     { "name": "find_api", "description": "Search the catalog by site, topic and the fields you need. Nothing runs." },
     { "name": "get_api", "description": "Show one API: coverage, health, fields, inputs and sample records. Nothing runs." },
+    { "name": "describe_api_filters", "description": "List the categories and filters a site offers for an API that takes filters. Free; nothing runs. Needs an API key." },
     { "name": "run_api", "description": "Run a catalog API and return its records. Charged per record delivered. Needs an API key." },
     { "name": "request_source", "description": "Ask CleanedWeb to add a site the catalog does not cover. Nothing is charged. Needs an API key." },
     { "name": "list_runs", "description": "List recent runs. Needs an API key." },
     { "name": "get_run", "description": "Show one run. Needs an API key." },
     { "name": "get_run_items", "description": "Read the records a run has committed so far. Needs an API key." },
     { "name": "get_run_result", "description": "Read a run's final answer. Needs an API key." },
-    { "name": "abort_run", "description": "Stop a run. Needs an API key." }
+    { "name": "abort_run", "description": "Stop a run. Needs an API key." },
+    { "name": "get_run_changes", "description": "List what is new, changed or gone since an earlier run of the same API. Needs an API key." }
   ],
   "tools_generated": true,
   "keywords": ["web data", "structured data", "rest api", "scraping", "catalog"],

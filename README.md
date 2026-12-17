@@ -237,8 +237,10 @@ elsewhere, copy the folder into the client's skills directory.
 | `find_api` | `read` | Searches the catalog by `site`, `topic` and the `fields` you need. Each match lists the fields it returns and lacks, its inputs, how it has run lately, and the `run_api` call that runs it. Nothing runs. |
 | `get_api` | `read` | One API: coverage, limitations, health, recent runs, and per endpoint its fields, inputs and three saved sample records. Nothing runs. |
 | `run_api` | `run` | Runs a catalog endpoint, or one of your own APIs, and answers with its records. Charged per record delivered. |
+| `describe_api_filters` | `read` | For an API whose inputs include filters, lists the site's categories and filters (keys, allowed values with counts, range bounds), read live. Free; nothing runs. |
 | `request_source` | `read` | Asks CleanedWeb to add a site: the page that lists the records, what they are, and the fields needed. Nothing is charged. |
 | `list_runs`, `get_run`, `get_run_items`, `get_run_result`, `abort_run` | `read` / `run` | Follow and stop runs. |
+| `get_run_changes` | `read` | What is new, changed or gone in a run since an earlier run of the same API, one event per record with before and after values. |
 
 With an API key, the schedule tools are also listed: `schedule_run`, `list_schedules`,
 `pause_schedule`, `resume_schedule`, `delete_schedule`.
@@ -267,7 +269,7 @@ there to disconnect the client. Untick **Run APIs** when approving to give a cli
 - [Steam Game Reviews API](https://cleanedweb.com/catalog/steam-game-reviews-api/?utm_source=github&utm_medium=mcp-repo): reviews of a game with playtime and votes
 - [GitHub Topic Repositories API](https://cleanedweb.com/catalog/github-topics-repositories-api/?utm_source=github&utm_medium=mcp-repo): public repositories under a topic
 - [Y Combinator Startup Jobs API](https://cleanedweb.com/catalog/y-combinator-startup-jobs-api/?utm_source=github&utm_medium=mcp-repo): startup jobs with batch and salary range
-- [Craigslist Job Listings API](https://cleanedweb.com/catalog/craigslist-job-listings-api/?utm_source=github&utm_medium=mcp-repo): local job posts by city and keyword
+- [Zillow Properties for Sale API](https://cleanedweb.com/catalog/zillow-properties-for-sale-api/?utm_source=github&utm_medium=mcp-repo): homes for sale in a city with price, beds and baths
 - [Reddit Subreddit Search API](https://cleanedweb.com/catalog/reddit-subreddit-search-api/?utm_source=github&utm_medium=mcp-repo): search one subreddit's posts by keyword
 - [Docker Hub Images API](https://cleanedweb.com/catalog/docker-hub-images-api/?utm_source=github&utm_medium=mcp-repo): image search with pulls and stars
 - [Browse the whole catalog](https://cleanedweb.com/catalog/?utm_source=github&utm_medium=mcp-repo)

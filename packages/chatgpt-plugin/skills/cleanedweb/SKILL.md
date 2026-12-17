@@ -34,13 +34,17 @@ If the tools are not available, connect the CleanedWeb plugin first (see
    - `idempotency_key`, a fresh unique string per intended run. Reusing the same key and arguments
      returns the same run and never charges twice, so reuse it when retrying, never to run again.
    - `fields` to the ones needed, to keep the answer short.
+   - `input.filters` when the match takes filters (find_api marks it): call `describe_api_filters`
+     with its `endpoint_id` (and a category or search words) first; it reads the site's live
+     categories and filter values, is free and runs nothing. Pass `{key: value}` as it lists them.
    Runs are charged per record delivered (5,000 free once, then from $1 per 1,000; a run that
    returns no records is free). Confirm with the user before any run that could return thousands of
    records, and never loop `run_api` to page through large collections without asking.
 4. **Long runs.** A run that ends within `wait_seconds` (default 85) answers with records. A longer
    one answers with a `run_id`: poll `get_run`, read partial records with `get_run_items` (pass
    `next_cursor` as `cursor`), take the final answer from `get_run_result`, or stop it with
-   `abort_run`. `list_runs` shows earlier runs.
+   `abort_run`. `list_runs` shows earlier runs. `get_run_changes` lists what is new, changed or
+   gone since an earlier run of the same API, which suits scheduled runs.
 5. **Not covered: `request_source`.** When `find_api` answers `next: "request_source"` (or no match
    fits), call `request_source` with the `url` of the page that lists the records, what the
    `records` are, and the `fields` needed. Nothing is built or charged. Tell the user the site has
