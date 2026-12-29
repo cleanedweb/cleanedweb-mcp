@@ -234,7 +234,7 @@ elsewhere, copy the folder into the client's skills directory.
 
 | Tool | Scope | What it does |
 | --- | --- | --- |
-| `find_api` | `read` | Searches the catalog by `site`, `topic` and the `fields` you need. Each match lists the fields it returns and lacks, its inputs, how it has run lately, and the `run_api` call that runs it. Nothing runs. |
+| `find_api` | `read` | Searches the catalog by `site`, `topic` and the `fields` you need. Each match lists the fields it returns and lacks, its inputs, how it has run lately, and the `run_api` call that runs it. Give a page's full link as `site` and `read_page` is the call that reads that page as Markdown. Nothing runs. |
 | `get_api` | `read` | One API: coverage, limitations, health, recent runs, and per endpoint its fields, inputs and three saved sample records. Nothing runs. |
 | `run_api` | `run` | Runs a catalog endpoint, or one of your own APIs, and answers with its records. Charged per record delivered. |
 | `describe_api_filters` | `read` | For an API whose inputs include filters, lists the site's categories and filters (keys, allowed values with counts, range bounds), read live. Free; nothing runs. |

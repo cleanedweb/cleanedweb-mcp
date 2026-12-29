@@ -9,6 +9,15 @@ The Claude Code, Cursor and Gemini CLI plugin manifests carry the repository rel
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-29
+
+### Added
+- Both agent skills: how to read one page (a menu, an article, a PDF) as Markdown with the Web Page
+  Reader, which `find_api` offers as `read_page`.
+
+### Changed
+- Both agent skills are about 45% shorter, so they take less of the agent's context.
+
 ## [1.2.0] - 2026-12-17
 
 ### Added
@@ -66,6 +75,7 @@ The Claude Code, Cursor and Gemini CLI plugin manifests carry the repository rel
 - The `cleanedweb` agent skill, shipped with the Claude Code plugin.
 - CI for the npm, Python and `.mcpb` packages; gated npm and PyPI publish workflows.
 
-[Unreleased]: https://github.com/cleanedweb/cleanedweb-mcp/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/cleanedweb/cleanedweb-mcp/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/cleanedweb/cleanedweb-mcp/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/cleanedweb/cleanedweb-mcp/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/cleanedweb/cleanedweb-mcp/releases/tag/v1.1.0
