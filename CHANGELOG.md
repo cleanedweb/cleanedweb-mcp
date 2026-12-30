@@ -9,6 +9,9 @@ The Claude Code, Cursor and Gemini CLI plugin manifests carry the repository rel
 
 ## [Unreleased]
 
+### Added
+- README: the `update_schedule` and `test_schedule_alert` tools, and Slack alerts on schedules.
+
 ## [1.3.0] - 2026-12-29
 
 ### Added

@@ -242,8 +242,11 @@ elsewhere, copy the folder into the client's skills directory.
 | `list_runs`, `get_run`, `get_run_items`, `get_run_result`, `abort_run` | `read` / `run` | Follow and stop runs. |
 | `get_run_changes` | `read` | What is new, changed or gone in a run since an earlier run of the same API, one event per record with before and after values. |
 
-With an API key, the schedule tools are also listed: `schedule_run`, `list_schedules`,
-`pause_schedule`, `resume_schedule`, `delete_schedule`.
+With an API key, the schedule tools are also listed: `schedule_run`, `list_schedules`, `update_schedule`,
+`pause_schedule`, `resume_schedule`, `delete_schedule` and `test_schedule_alert`.
+
+A schedule can post new records to a Slack channel: give `schedule_run` an `alert` with `notify_slack`, a Slack
+incoming webhook link. `test_schedule_alert` sends a test message there first; it starts no run and costs nothing.
 
 A typical sequence: `find_api` with `site: "www.blocket.se"` and `fields: ["title", "price"]`,
 then `get_api` to check its sample records, then `run_api` with the match's `run_with` arguments, a
