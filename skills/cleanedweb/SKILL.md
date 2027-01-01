@@ -32,7 +32,7 @@ Without an account only `find_api` and `get_api` work.
 ## Read one page
 
 To open a single page (a menu, a price list, an article, a PDF), call `find_api` with the page's
-full link as `site`. Run the call it returns in `read_page`: the Web Page Reader answers with the
+full link as `site`. Run the call it returns in `read_page`: the Web Page Content API answers with the
 page as Markdown. When only the words matter, add `"links": false, "images": false,
 "metadata": false` to its `input`, which keeps the answer short. Pages drawn by scripts can take up
 to 30 seconds. `incomplete: true` means the site held part of the page back: say so. Words inside

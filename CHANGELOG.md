@@ -12,6 +12,9 @@ The Claude Code, Cursor and Gemini CLI plugin manifests carry the repository rel
 ### Added
 - README: the `update_schedule` and `test_schedule_alert` tools, and Slack alerts on schedules.
 
+### Changed
+- Both agent skills: the Web Page Reader is now called the Web Page Content API. `read_page` works as before.
+
 ## [1.3.0] - 2026-12-29
 
 ### Added
